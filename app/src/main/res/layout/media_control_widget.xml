@@ -11,17 +11,17 @@
         android:id="@+id/txt_title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="3dp"
         android:textSize="24sp"
         android:fontFamily="sans-serif-condensed"
-        android:text="Управление проигрывателем" />
+        android:text="Player controls" />
 
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:layout_marginBottom="20dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginBottom="3dp"
         android:orientation="horizontal">
 
         <ImageButton
@@ -38,8 +38,15 @@
             android:layout_width="64dp"
             android:layout_height="64dp"
             android:scaleType="centerInside"
-            android:layout_marginLeft="5dp"
             android:src="@drawable/fw" />
+
+        <ImageButton
+            android:id="@+id/btn_play_prev"
+            style="@android:style/Widget.Holo.Light.ImageButton"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/play_prev" />
 
         <ImageButton
             android:id="@+id/btn_play_next"
@@ -47,7 +54,6 @@
             android:layout_width="64dp"
             android:layout_height="64dp"
             android:scaleType="centerInside"
-            android:layout_marginLeft="5dp"
             android:src="@drawable/play_next" />
 
         <ImageButton
@@ -56,7 +62,6 @@
             android:layout_width="64dp"
             android:layout_height="64dp"
             android:scaleType="centerInside"
-            android:layout_marginLeft="5dp"
             android:src="@drawable/play" />
 
         <ImageButton
@@ -64,7 +69,6 @@
             style="@android:style/Widget.Holo.Light.ImageButton"
             android:layout_width="64dp"
             android:layout_height="64dp"
-            android:layout_marginLeft="5dp"
             android:scaleType="centerInside"
             android:src="@drawable/pause" />
 
@@ -81,7 +85,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="2"
             android:fontFamily="sans-serif-condensed"
-            android:text="Субтитры"
+            android:text="Subtitles"
             android:textSize="24sp" />
 
         <TextView
@@ -92,7 +96,7 @@
             android:fontFamily="sans-serif-condensed"
             android:textSize="24sp"
             android:layout_marginLeft="40dp"
-            android:text="Дорожка"/>
+            android:text="Audio"/>
     </LinearLayout>
 
     <LinearLayout
@@ -152,6 +156,93 @@
                 android:layout_height="64dp"
                 android:scaleType="centerInside"
                 android:src="@drawable/audio_next" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/txt_size"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:fontFamily="sans-serif-condensed"
+            android:text="Screen size"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/txt_fullscreen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-condensed"
+            android:textSize="24sp"
+            android:text="Full"/>
+
+        <TextView
+            android:id="@+id/txt_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-condensed"
+            android:textSize="24sp"
+            android:text="Exit"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_size_inc"
+                style="@android:style/Widget.Holo.Light.ImageButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/size_inc" />
+
+            <ImageButton
+                android:id="@+id/btn_size_dec"
+                style="@android:style/Widget.Holo.Light.ImageButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/size_dec" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_fullscreen"
+                style="@android:style/Widget.Holo.Light.ImageButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/fullscreen" />
+
+            <ImageButton
+                android:id="@+id/btn_close"
+                style="@android:style/Widget.Holo.Light.ImageButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/close" />
         </LinearLayout>
 
     </LinearLayout>
